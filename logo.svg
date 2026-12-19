@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none" role="img" aria-label="Purple logo">
+  <defs>
+    <linearGradient id="pg" x1="12" y1="8" x2="54" y2="56" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#c9afe8"/>
+      <stop offset="0.55" stop-color="#8b5fd1"/>
+      <stop offset="1" stop-color="#5d32a3"/>
+    </linearGradient>
+  </defs>
+  <!-- Sweeping architectural ribbon bowl (Zaha-inspired fluid cantilever) -->
+  <path d="M16 11h21.5C47.7 11 54 17 54 26.2c0 9.4-6.8 15.8-17.8 15.8H26.5c2.5-4.4 5.8-7.4 10.6-8.4 4.2-.9 7-3.4 7-7.4 0-3.8-2.8-6.4-7.4-6.4H24.5V54H16V11Z" fill="#ffffff"/>
+  <!-- Diagonal structural fin intersecting the column -->
+  <path d="M24.5 34.2C32 32.8 40.5 30 48.2 21.6 46.8 33.4 39.2 42 26.5 42H24.5v-7.8Z" fill="url(#pg)"/>
+  <!-- Floating plinth / architectural axis bar -->
+  <rect x="38" y="48.5" width="13" height="3.6" fill="url(#pg)"/>
+  <circle cx="52" cy="50.3" r="3" fill="#e1d0f5"/>
+</svg>
